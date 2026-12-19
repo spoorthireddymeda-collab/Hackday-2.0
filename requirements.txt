@@ -1,6 +1,2 @@
-
-# ScamShield initial version
-# Python 3.10+
-
 streamlit>=1.40.0
 pandas>=2.2.0

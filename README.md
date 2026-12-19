@@ -1,58 +1,43 @@
+# ScamShield
 
-# 🛡️ ScamShield
-
-### AI-Assisted Regional Language Scam Detection System
-
-ScamShield is a digital safety platform designed to identify suspicious loan messages, financial fraud patterns and potentially malicious URLs.
+Regional Language Scam Detection and Protection Platform.
 
 ## Features
 
-- English and Telugu scam phrase detection
-- Suspicious loan offer detection
-- Advance payment request detection
-- OTP and PIN request detection
-- Suspicious URL analysis
-- Explainable risk scoring
-- SQLite scan history
-- Streamlit dashboard
+- Individual account registration
+- Password-protected login
+- Support for 200+ registered accounts
+- Separate user scan histories
+- English and Telugu scam detection
+- Suspicious URL screening
+- Personal dashboard
+- Scan history download
 
-## Technology Stack
+## Technologies
 
 - Python
 - Streamlit
 - SQLite
 - Pandas
-- Regular Expressions
-- NLP (planned enhancements)
-- Kotlin (planned Android application)
 
 ## Installation
 
-Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd hackday-2.0-decodep-
-```
+Install Python 3.10 or later.
 
 Install dependencies:
 
-```bash
 python -m pip install -r requirements.txt
-```
 
-Run the application:
+## Run the application
 
-```bash
-streamlit run main.py
-```
+python -m streamlit run main.py
 
-## Project Status
+## Database
 
-Initial prototype under development.
+The application automatically creates:
 
-## Disclaimer
+database/scamshield.db
 
-ScamShield is an experimental screening tool.
-Its results are not proof of fraud or a guarantee
-of safety.
+User accounts and scan histories are stored in this database.
+
+Do not delete this file if you want to preserve user data.
