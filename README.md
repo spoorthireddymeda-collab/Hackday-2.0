@@ -1,43 +1,33 @@
 # ScamShield
 
-Regional Language Scam Detection and Protection Platform.
+> **Live Demo:** [Launch ScamShield Web App](https://scamshield-security.streamlit.app)  
+> **Hackathon:** Hackday 2.0 by Decodep Community (December 2026)  
+> **Team Members:** Jhansi (`@jhansi977`) & Spoorthi Reddy (`@spoorthireddymeda-collab`)
 
-## Features
+Regional Language Scam Detection and Protection Platform supporting English and Telugu scam analysis, suspicious URL screening, and user-specific scan history.
 
-- Individual account registration
-- Password-protected login
-- Support for 200+ registered accounts
-- Separate user scan histories
-- English and Telugu scam detection
-- Suspicious URL screening
-- Personal dashboard
-- Scan history download
+## Problem Statement
+Digital fraud and phishing messages increasingly target regional language speakers in Telugu and English, making it difficult for everyday users to verify suspicious links and messages before falling victim.
 
-## Technologies
+## Key Features
+* **Multi-Language Scam Detection:** Analyzes suspicious messages in both English and Telugu.
+* **URL Threat Screening:** Evaluates links for phishing patterns and high-risk indicators.
+* **Risk Scoring Engine:** Classifies threats with clear risk levels and actionable safety guidance.
+* **User Accounts & History:** Password-protected login with individual SQLite scan histories and downloadable reports.
 
-- Python
-- Streamlit
-- SQLite
-- Pandas
+## Tech Stack
+* **Frontend & UI:** Streamlit
+* **Backend & Detection Logic:** Python, Pandas
+* **Database:** SQLite (`database/scamshield.db`)
 
-## Installation
+## Project Structure
+* `main.py` — Main Streamlit application and user interface
+* `detection_engine/` — Message analysis, URL screening, and risk scoring modules
+* `database/` — SQLite database initialization and user scan history storage
+* `requirements.txt` — Python dependencies
 
-Install Python 3.10 or later.
-
-Install dependencies:
-
-python -m pip install -r requirements.txt
-
-## Run the application
-
-python -m streamlit run main.py
-
-## Database
-
-The application automatically creates:
-
-database/scamshield.db
-
-User accounts and scan histories are stored in this database.
-
-Do not delete this file if you want to preserve user data.
+## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd Hackday-2.0
